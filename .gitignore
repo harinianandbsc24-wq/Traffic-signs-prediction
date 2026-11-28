@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+traffic_sign_history.db
+
+dataset/
+results/
+
+models/*
+!models/traffic_sign_cnn_128_v2.keras
+!models/class_names_cnn_128_v2.json
