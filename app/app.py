@@ -1067,20 +1067,19 @@ if page == "Home":
 # =====================================================
 # 12. LIVE DETECTION PAGE
 # =====================================================
-
 elif page == "Live Detection":
 
-    st.markdown(
-        '<div class="main-title">Live Traffic Sign Detection</div>',
-        unsafe_allow_html=True
+    st.title("Live Detection")
+
+    st.warning(
+        "Live camera detection is temporarily disabled "
+        "while deployment compatibility is being tested."
     )
 
-    st.markdown(
-        '<div class="subtitle">Camera classification, GPS tagging and voice assistance.</div>',
-        unsafe_allow_html=True
+    st.info(
+        "Image upload and prediction are still available "
+        "on the Home page."
     )
-
-    st.divider()
 
     # -----------------------------------------------
     # GPS LOCATION
