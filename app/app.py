@@ -1,4 +1,3 @@
-
 import streamlit as st
 import tensorflow as tf
 import numpy as np
@@ -8,7 +7,6 @@ import io
 import cv2
 import pandas as pd
 import matplotlib.pyplot as plt
-import av
 import json as json_module
 import streamlit.components.v1 as components
 
@@ -20,7 +18,6 @@ except ImportError:
 from pathlib import Path
 from datetime import datetime
 from PIL import Image
-from streamlit_webrtc import webrtc_streamer, WebRtcMode
 
 
 # =====================================================
